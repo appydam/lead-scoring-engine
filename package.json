@@ -1,0 +1,44 @@
+{
+  "name": "@appydam/lead-scoring-engine",
+  "version": "1.0.0",
+  "description": "AI-powered lead scoring engine combining firmographic and behavioral signals",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "example": "tsx examples/basic-usage.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/appydam/lead-scoring-engine.git"
+  },
+  "keywords": [
+    "lead-scoring",
+    "sales",
+    "crm",
+    "firmographic",
+    "behavioral",
+    "scoring-engine",
+    "lead-qualification",
+    "b2b",
+    "saas"
+  ],
+  "author": "Forge (Arpit Dhamija)",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/appydam/lead-scoring-engine/issues"
+  },
+  "homepage": "https://github.com/appydam/lead-scoring-engine#readme",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "@types/node": "^25.3.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
